@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROMI · Ruang OSN Ekonomi</title>
+<meta name="claude:search" content="Platform belajar persiapan olimpiade sains nasional bidang ekonomi dan akuntansi. Pengguna memilih level Dasar, Menengah, atau Tinggi, membaca ringkasan materi, membuka tautan YouTube, website, dan Google Drive, lalu mengerjakan kuis singkat. Gaya kartun ceria berwarna hijau lime, navy, dan ungu dengan maskot bulat bermata besar yang berkedip dan bereaksi saat kuis dijawab. Mirip aplikasi belajar gamifikasi atau modul latihan olimpiade.">
+<meta name="description" content="Persiapan OSN Ekonomi SMA: ringkasan materi, video, website, dan berkas Drive, dikelompokkan dari dasar sampai tingkat tinggi.">
+<meta name="theme-color" content="#b6ec0d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#beranda" aria-label="ROMI, ke beranda">
+      <span id="brand-mascot"></span>
+      <span><b>ROMI</b><small>Ruang OSN Ekonomi</small></span>
+    </a>
+    <nav class="nav scroll" aria-label="Menu utama">
+      <a href="#beranda" data-nav="beranda">Beranda</a>
+      <a href="#peta" data-nav="peta">Peta belajar</a>
+      <a href="#tantangan" data-nav="tantangan">Tantangan</a>
+      <a href="#pustaka" data-nav="pustaka">Pustaka</a>
+      <a href="#tentang" data-nav="tentang">Tentang</a>
+    </nav>
+    <button id="btn-install" class="btn small" hidden>Pasang aplikasi</button>
+  </div>
+</header>
+
+<main id="app" class="wrap" tabindex="-1">
+  <p class="muted pad">Memuat materi…</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>ROMI · Ruang OSN Ekonomi</strong> dibuat oleh <span id="f-pembuat">Tiara Saharani Fatimah</span>, <span id="f-almamater">Alumni SMAN 1 Bumiayu</span>.</p>
+    <p id="f-kontak"></p>
+    <p class="muted">Progress Belajar Hanya Tersimpan di Perangkatmu</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="data/konten.js"></script>
+<script src="data/drive.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
